@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="bccsablecompat"
+version="0.1.0"
+displayName="Better Cubic Chunks - Sable Compatibility"
+authors="Compatibility project"
+description='''Experimental compatibility layer for item drops spawned from Sable physical sub-levels in Better Cubic Chunks worlds.'''
+
+[[dependencies.bccsablecompat]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bccsablecompat]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
