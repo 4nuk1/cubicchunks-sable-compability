@@ -4,11 +4,8 @@ pluginManagement {
         maven { url = 'https://maven.neoforged.net/releases' }
     }
 }
-dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
-    repositories {
-        mavenCentral()
-        maven { url = 'https://maven.neoforged.net/releases' }
-    }
-}
+
+// Do not use FAIL_ON_PROJECT_REPOS here: NeoForge ModDev adds the
+// Mojang Minecraft Libraries repository while applying its plugin.
+// Gradle's default PREFER_PROJECT mode allows that repository to be added.
 rootProject.name = 'bettercubicchunks-sable-compat'
